@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static',
+    filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2>Smart Planner</h2>
+
+        <ul>
+
+            <li><a href="/dashboard">🏠 Dashboard</a></li>
+
+            <li><a href="/tasks">📝 Tasks</a></li>
+
+            <li><a href="/analytics">📊 Analytics</a></li>
+
+            <li><a href="/study-timer">⏱ Study Timer</a></li>
+
+            <li><a href="/mood-planner">🧠 Mood Planner</a></li>
+
+            <li><a href="/profile">👤 Profile</a></li>
+
+            <li><a href="/settings">⚙ Settings</a></li>
+
+            <li><a href="/logout">🚪 Logout</a></li>
+
+        </ul>
+
+    </div>
+
+    <div class="main-content">
+
+        <h1>Smart Learning Planner</h1>
+
+        <div class="dashboard-cards">
+
+            <div class="dashboard-card">
+
+                <h2>📘 Total Tasks</h2>
+
+                <h1>30</h1>
+
+                <p>Tasks scheduled</p>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <h2>✅ Completed Tasks</h2>
+
+                <h1>24</h1>
+
+                <p>Excellent productivity</p>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <h2>🎯 Focus Score</h2>
+
+                <h1>82%</h1>
+
+                <p>Consistency improving</p>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <h2>🔥 Study Streak</h2>
+
+                <h1>7 Days</h1>
+
+                <p>Keep maintaining rhythm</p>
+
+            </div>
+
+        </div>
+
+        <div class="dashboard-sections">
+
+            <div class="dashboard-box">
+
+                <h2>⚠️ Overdue Tasks</h2>
+
+                <p>DBMS Assignment</p>
+
+                <p>DSA Revision</p>
+
+                <p>Operating Systems Notes</p>
+
+            </div>
+
+            <div class="dashboard-box">
+
+                <h2>🤖 AI Suggestions</h2>
+
+                <p>
+                    Focus on DBMS today.
+                </p>
+
+                <p>
+                    Your consistency dropped
+                    slightly this week.
+                </p>
+
+                <p>
+                    Schedule a revision session
+                    for Python.
+                </p>
+
+            </div>
+
+            <div class="dashboard-box">
+
+                <h2>⏱ Active Study Timer</h2>
+
+                <p>Current Subject: Python</p>
+
+                <p>Session Type: Pomodoro</p>
+
+                <p>Progress: 18 / 25 Minutes</p>
+
+            </div>
+
+            <div class="dashboard-box">
+
+                <h2>📊 Productivity Overview</h2>
+
+                <p>Weekly Productivity: 82%</p>
+
+                <p>Pending Tasks: 6</p>
+
+                <p>Completed This Week: 24</p>
+
+            </div>
+
+        </div>
+
+        <div class="motivation-section">
+
+            <h2>🚀 Daily Motivation</h2>
+
+            <p>
+                Small consistent efforts every day
+                create massive long-term success.
+            </p>
+
+        </div>
+
+    </div>
+<script src="{{ url_for('static',
+filename='js/dashboard.js') }}"></script>
+</body>
+
+</html>

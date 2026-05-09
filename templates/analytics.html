@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Analytics Dashboard</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static',
+    filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2>Smart Planner</h2>
+
+        <ul>
+
+            <li><a href="/dashboard">🏠 Dashboard</a></li>
+
+            <li><a href="/tasks">📝 Tasks</a></li>
+
+            <li><a href="/analytics">📊 Analytics</a></li>
+
+            <li><a href="/study-timer">⏱ Study Timer</a></li>
+
+            <li><a href="/mood-planner">🧠 Mood Planner</a></li>
+
+            <li><a href="/profile">👤 Profile</a></li>
+
+            <li><a href="/settings">⚙ Settings</a></li>
+
+            <li><a href="/logout">🚪 Logout</a></li>
+
+        </ul>
+
+    </div>
+
+    <div class="main-content">
+
+        <h1>Analytics Dashboard</h1>
+
+        <div class="analytics-cards">
+
+            <div class="analytics-card">
+
+                <h2>🎯 Focus Score</h2>
+
+                <h1>82%</h1>
+
+                <p>Excellent consistency this week</p>
+
+            </div>
+
+            <div class="analytics-card">
+
+                <h2>🔥 Study Streak</h2>
+
+                <h1>7 Days</h1>
+
+                <p>Maintain your consistency</p>
+
+            </div>
+
+            <div class="analytics-card">
+
+                <h2>⚠️ Burnout Risk</h2>
+
+                <h1>Medium</h1>
+
+                <p>Take short breaks regularly</p>
+
+            </div>
+
+            <div class="analytics-card">
+
+                <h2>📘 Study Hours</h2>
+
+                <h1>24h</h1>
+
+                <p>Total study time this week</p>
+
+            </div>
+
+        </div>
+
+        <div class="analytics-section">
+
+            <div class="progress-card">
+
+                <h2>📊 Productivity Graphs</h2>
+
+                <p>✅ Completed Tasks: 24</p>
+
+                <p>⏳ Pending Tasks: 6</p>
+
+                <p>📈 Weekly Progress: 82%</p>
+
+                <p>🔥 Consistency Trend: Improving</p>
+
+            </div>
+
+            <div class="progress-card">
+
+                <h2>📝 Task Completion Analysis</h2>
+
+                <p>Total Tasks: 30</p>
+
+                <p>Completed Tasks: 24</p>
+
+                <p>Overdue Tasks: 2</p>
+
+                <p>Completion Percentage: 82%</p>
+
+            </div>
+
+            <div class="progress-card">
+
+                <h2>📚 Subject-Wise Performance</h2>
+
+                <p>Most Studied: Python</p>
+
+                <p>Weak Subject: DBMS</p>
+
+                <p>Neglected Subject: DSA</p>
+
+            </div>
+
+            <div class="progress-card">
+
+                <h2>🎯 Focus Score Analytics</h2>
+
+                <p>Consistency Score: 82%</p>
+
+                <p>Concentration Quality: High</p>
+
+                <p>Timer Usage: Excellent</p>
+
+            </div>
+
+            <div class="progress-card">
+
+                <h2>⏱ Study Time Analytics</h2>
+
+                <p>Daily Study Time: 3h 40m</p>
+
+                <p>Weekly Study Hours: 24h</p>
+
+                <p>Subject-Wise Hours:</p>
+
+                <p>Python → 10h</p>
+
+                <p>DBMS → 7h</p>
+
+                <p>DSA → 5h</p>
+
+            </div>
+
+            <div class="progress-card">
+
+                <h2>⚠️ Burnout Analytics</h2>
+
+                <p>Overload Pattern: Moderate</p>
+
+                <p>Excessive Pending Tasks: 3</p>
+
+                <p>Productivity Drop: 12%</p>
+
+            </div>
+
+            <div class="progress-card">
+
+                <h2>🔥 Streak Analytics</h2>
+
+                <p>Current Study Streak: 7 Days</p>
+
+                <p>Best Streak: 15 Days</p>
+
+                <p>Task Completion Streak: 5 Days</p>
+
+            </div>
+
+        </div>
+
+        <div class="chart-placeholder">
+
+            <h2>📈 Productivity Trends</h2>
+
+            <div class="fake-chart">
+
+    <div class="chart-item">
+
+        <div class="bar bar1"></div>
+
+        <p>Mon</p>
+
+    </div>
+
+    <div class="chart-item">
+
+        <div class="bar bar2"></div>
+
+        <p>Tue</p>
+
+    </div>
+
+    <div class="chart-item">
+
+        <div class="bar bar3"></div>
+
+        <p>Wed</p>
+
+    </div>
+
+    <div class="chart-item">
+
+        <div class="bar bar4"></div>
+
+        <p>Thu</p>
+
+    </div>
+
+    <div class="chart-item">
+
+        <div class="bar bar5"></div>
+
+        <p>Fri</p>
+
+    </div>
+
+</div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

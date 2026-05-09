@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Mood Planner</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static',
+    filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2>Smart Planner</h2>
+
+        <ul>
+
+            <li><a href="/dashboard">🏠 Dashboard</a></li>
+
+            <li><a href="/tasks">📝 Tasks</a></li>
+
+            <li><a href="/analytics">📊 Analytics</a></li>
+
+            <li><a href="/study-timer">⏱ Study Timer</a></li>
+
+            <li><a href="/mood-planner">🧠 Mood Planner</a></li>
+
+            <li><a href="/profile">👤 Profile</a></li>
+
+            <li><a href="/settings">⚙ Settings</a></li>
+
+            <li><a href="/logout">🚪 Logout</a></li>
+
+        </ul>
+
+    </div>
+
+    <div class="main-content">
+
+        <h1>Mood Planner</h1>
+
+        <h2>
+            How are you feeling today?
+        </h2>
+
+        <div class="mood-container">
+
+            <div class="mood-card"
+            onclick="selectMood('Focused')">
+
+                😊
+
+                <h3>Focused</h3>
+
+            </div>
+
+            <div class="mood-card"
+            onclick="selectMood('Tired')">
+
+                😴
+
+                <h3>Tired</h3>
+
+            </div>
+
+            <div class="mood-card"
+            onclick="selectMood('Stressed')">
+
+                😖
+
+                <h3>Stressed</h3>
+
+            </div>
+
+            <div class="mood-card"
+            onclick="selectMood('Energetic')">
+
+                ⚡
+
+                <h3>Energetic</h3>
+
+            </div>
+
+            <div class="mood-card"
+            onclick="selectMood('Relaxed')">
+
+                😌
+
+                <h3>Relaxed</h3>
+
+            </div>
+
+        </div>
+
+        <div class="mood-result">
+
+            <h2 id="selectedMood">
+                No Mood Selected
+            </h2>
+
+            <h3 id="moodSuggestion">
+                Mood suggestions will appear here.
+            </h3>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static',
+    filename='js/mood_planner.js') }}"></script>
+
+</body>
+
+</html>

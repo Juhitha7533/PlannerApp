@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Study Timer</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2>Smart Planner</h2>
+
+        <ul>
+
+            <li><a href="/dashboard">🏠 Dashboard</a></li>
+
+            <li><a href="/tasks">📝 Tasks</a></li>
+
+            <li><a href="/analytics">📊 Analytics</a></li>
+
+            <li><a href="/study-timer">⏱ Study Timer</a></li>
+
+            <li><a href="/mood-planner">🧠 Mood Planner</a></li>
+
+            <li><a href="/profile">👤 Profile</a></li>
+
+            <li><a href="/settings">⚙ Settings</a></li>
+
+            <li><a href="/logout">🚪 Logout</a></li>
+
+        </ul>
+
+    </div>
+
+    <div class="main-content">
+
+        <div class="study-header">
+
+            <h1>Study Timer</h1>
+
+            <button class="add-subject-btn"
+            onclick="addSubject()">
+                ➕ Add Subject
+            </button>
+
+        </div>
+
+        <div class="subject-input-box">
+
+            <input type="text"
+            id="subjectInput"
+            placeholder="Enter Subject">
+
+        </div>
+
+        <h2>Today's Scheduled Subjects</h2>
+
+        <div id="subjectsContainer"
+        class="subjects-container">
+
+        </div>
+
+        <div class="timer-box">
+
+            <h2 id="currentSubject">
+                No Subject Selected
+            </h2>
+
+            <div id="timerDisplay">
+                00:00:00
+            </div>
+
+            <div class="timer-buttons">
+
+                <button onclick="startTimer()">
+                    Start
+                </button>
+
+                <button onclick="pauseTimer()">
+                    Pause
+                </button>
+
+                <button onclick="resetTimer()">
+                    Reset
+                </button>
+
+            </div>
+
+            <div class="focus-mode">
+
+                <h3>Focus Session Type</h3>
+
+                <select id="focusMode">
+
+                    <option value="25">
+                        Pomodoro Mode (25 min)
+                    </option>
+
+                    <option value="50">
+                        Deep Focus Session (50 min)
+                    </option>
+
+                    <option value="15">
+                        Quick Revision (15 min)
+                    </option>
+
+                    <option value="90">
+                        Extreme Focus (90 min)
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="session-progress">
+
+                <h3 id="progressText">
+                    Session Progress:
+                    0 / 25 Minutes
+                </h3>
+
+            </div>
+
+            <div class="today-study-time">
+
+                <h3 id="todayStudy">
+                    Today's Study Time:
+                    0 Minutes
+                </h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static',
+    filename='js/study_timer.js') }}"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Settings</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static',
+    filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2>Smart Planner</h2>
+
+        <ul>
+
+            <li><a href="/dashboard">🏠 Dashboard</a></li>
+
+            <li><a href="/tasks">📝 Tasks</a></li>
+
+            <li><a href="/analytics">📊 Analytics</a></li>
+
+            <li><a href="/study-timer">⏱ Study Timer</a></li>
+
+            <li><a href="/mood-planner">🧠 Mood Planner</a></li>
+
+            <li><a href="/profile">👤 Profile</a></li>
+
+            <li><a href="/settings">⚙ Settings</a></li>
+
+            <li><a href="/logout">🚪 Logout</a></li>
+
+        </ul>
+
+    </div>
+
+    <div class="main-content">
+
+        <h1>Settings</h1>
+
+        <div class="settings-container">
+
+            <div class="settings-card">
+
+                <h2>👤 Account Settings</h2>
+
+                <input type="text"
+                placeholder="Update Username">
+
+                <input type="email"
+                placeholder="Update Email">
+
+                <input type="password"
+                placeholder="Change Password">
+
+                <button>Save Changes</button>
+
+            </div>
+
+            <div class="settings-card">
+
+                <h2>🔔 Notification Settings</h2>
+
+                <label>
+
+                    <input type="checkbox" checked>
+
+                    Deadline Notifications
+
+                </label>
+
+                <label>
+
+                    <input type="checkbox" checked>
+
+                    Study Reminders
+
+                </label>
+
+                <label>
+
+                    <input type="checkbox">
+
+                    Sound Alerts
+
+                </label>
+
+            </div>
+
+            <div class="settings-card">
+
+                <h2>🌙 Theme Settings</h2>
+
+                <button onclick="toggleDarkMode()">
+                    Toggle Dark Mode
+                </button>
+
+            </div>
+
+            <div class="settings-card">
+
+                <h2>⏱ Study Preferences</h2>
+
+                <label>
+                    Pomodoro Duration
+                </label>
+
+                <select>
+
+                    <option>25 Minutes</option>
+
+                    <option>45 Minutes</option>
+
+                    <option>60 Minutes</option>
+
+                </select>
+
+                <label>
+                    Break Duration
+                </label>
+
+                <select>
+
+                    <option>5 Minutes</option>
+
+                    <option>10 Minutes</option>
+
+                    <option>15 Minutes</option>
+
+                </select>
+
+            </div>
+
+            <div class="settings-card">
+
+                <h2>📊 Analytics Preferences</h2>
+
+                <label>
+
+                    <input type="checkbox" checked>
+
+                    Weekly Productivity Report
+
+                </label>
+
+                <label>
+
+                    <input type="checkbox" checked>
+
+                    Focus Tracking
+
+                </label>
+
+                <label>
+
+                    <input type="checkbox">
+
+                    Burnout Detection Alerts
+
+                </label>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static',
+    filename='js/settings.js') }}"></script>
+
+</body>
+
+</html>
